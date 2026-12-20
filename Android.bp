@@ -5745,7 +5745,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/hw/camera.qcom.so",
             ],
             shared_libs: [
-                "libcamera_session_parameters.meizu",
                 "libc++",
                 "libcutils",
                 "liblog",
