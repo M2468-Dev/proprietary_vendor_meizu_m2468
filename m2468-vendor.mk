@@ -1681,3 +1681,10 @@ PRODUCT_PACKAGES += \
     wifidisplayhalservice \
     xtra-daemon \
     qccsyshal@1.2-service
+
+PRODUCT_PACKAGES += \
+    system_ext_priv-app_ims_lib_arm64_libimscamera_jni_so \
+    system_ext_priv-app_ims_lib_arm64_libimsmedia_jni_so \
+    vendor_lib64_libEGL_adreno_so \
+    vendor_lib64_libGLESv2_adreno_so \
+    vendor_lib64_libq3dtools_adreno_so
